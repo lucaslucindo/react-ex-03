@@ -1,47 +1,35 @@
-# Exercício 02 - Plataforma Front End React
+# Exercício 03 - Plataforma Front End React
 
-Este é um projeto chamado **Exercício 02** da disciplina **Plataforma Front End React**, que visa mostrar a familiarização com o React e tecnologias modernas de desenvolvimento.
+Este é um projeto chamado **Exercício 03** da disciplina **Plataforma Front End React**, que visa mostrar a familiarização com o React e tecnologias modernas de desenvolvimento.
 
 ## 📝 Descrição do Projeto
 
-Para este exercício, criamos um cliente para o **The Movies Database (TMDB)**, uma API gratuita para consulta de filmes e séries! O projeto lista os filmes mais populares de acordo com a plataforma, adiciona uma tela de detalhes para visualizar mais informações sobre cada filme, e implementa um sistema de favoritos usando Redux Toolkit.
+Neste exercício iremos implementar uma estratégia de cache utilizando o react-query. Essa biblioteca nos permite implementar uma série de recursos interessantes na aplicação, como: cache, invalidação de cache, cancelamento de requisições, pre-fetching e vários outros.
 
 ### 🎯 Funcionalidades
 
-- ✅ Listagem de filmes populares da API TMDB
-- ✅ Página de detalhes de filme individual
-- ✅ Sistema de favoritos com Redux Toolkit
-- ✅ Navegação entre páginas com React Router
-- ✅ Interface responsiva com Ant Design
-- ✅ TypeScript para tipagem forte
+- ✅ Listagem de filmes populares com paginação e carregamento rápido
+- ✅ Página de detalhes de filmes com informações completas
+- ✅ Favoritar e remover filmes com estado gerenciado globalmente via Redux Toolkit
+- ✅ Cache inteligente das requisições via React Query com tempo de expiração configurável
+- ✅ Prefetch dos dados do filme ao passar o mouse, melhorando a UX
+- ✅ Navegação SPA com React Router e Lazy Loading das páginas
+- ✅ Layout responsivo e estilizado com Ant Design (antd)
 
 ## 🛠 Tecnologias Utilizadas
 
-### Core
-- **React 18** - Biblioteca para construção de interfaces de usuário
-- **TypeScript** - Superset do JavaScript com tipagem estática
-- **Vite** - Build tool moderna e rápida para desenvolvimento
-
-### Estado e Roteamento
-- **Redux Toolkit** - Ferramenta oficial para gerenciamento de estado Redux simplificado
-- **React Redux** - Conexão oficial entre React e Redux
-- **React Router DOM** - Roteamento declarativo para aplicações React
-
-### UI e Estilização
-- **Ant Design (antd)** - Biblioteca de componentes UI com design profissional
-- **CSS3** - Estilização customizada
-
-### HTTP e API
-- **Axios** - Cliente HTTP para requisições à API
-- **TMDB API** - The Movie Database API para dados de filmes
-
-### Desenvolvimento
-- **ESLint** - Linter para identificação de problemas no código
-- **Vite HMR** - Hot Module Replacement para desenvolvimento rápido
+- **React 18** com **TypeScript** para desenvolvimento seguro e escalável  
+- **Vite** como ferramenta de build ultra-rápida  
+- **React Router DOM v6+** para roteamento declarativo  
+- **Redux Toolkit** para gerenciamento simplificado de estado global  
+- **React Redux** para conexão React-Redux com hooks tipados  
+- **React Query (@tanstack/react-query)** para gerenciamento de dados assíncronos e cache  
+- **Axios** para requisições HTTP à TMDB API  
+- **Ant Design (antd)** para componentes UI elegantes e responsivos
 
 ## 🚀 Como Executar o Projeto
 
 ### Pré-requisitos
 - Node.js (versão 16 ou superior)
 - npm ou yarn
-- Chave de API do TMDB
+- npm start

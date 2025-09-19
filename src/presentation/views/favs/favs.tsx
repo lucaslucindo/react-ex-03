@@ -5,7 +5,7 @@ import { removeMovie } from "../../../infrastructure/store/features/favs";
 
 const { Meta } = Card;
 
-export function Favs() {
+export default function Favs() {
     const dispatch = useAppDispatch();
     const favorites = useAppSelector((state) => state.favs.movies);
 
